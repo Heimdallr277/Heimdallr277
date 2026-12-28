@@ -1,6 +1,6 @@
 # Xinyi Mu, PhD
 
-**Computational Researcher & Modeller** · Eindhoven, the Netherlands
+**Computational Researcher & Modeler** · Eindhoven, the Netherlands
 
 **[Explore my interactive research portfolio →](https://heimdallr277.github.io/PhD-Research/)** · [Publications](https://heimdallr277.github.io/PhD-Research/resources.html#papers) · [LinkedIn](https://www.linkedin.com/in/xinyi-m-357348254/)
 
