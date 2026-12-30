@@ -8,7 +8,7 @@
 
 Can a majority survive a second vote? Could a group of firms save money together and still fall apart? I build models of how heterogeneous individual choices shape collective outcomes.
 
-I use Python to simulate decisions, test assumptions and compare policies under uncertainty. I trained in automation and control and earned my PhD at Eindhoven University of Technology.
+I use Python to simulate decisions, test assumptions and compare policies under uncertainty. I trained in automation and control and earned my PhD at Eindhoven University of Technology in 2026. I am first author of four peer-reviewed articles, in *Applied Energy*, *Renewable and Sustainable Energy Reviews*, *Energy and Buildings* and *Energy Strategy Reviews*.
 
 ## Selected work
 
@@ -26,3 +26,4 @@ My Streamlit app compares six cost-sharing rules and checks which groups of firm
 
 **[Conversion timing](https://github.com/Heimdallr277/Environmental-Assessment-Framework)** · Simulation and life cycle assessment  
 I held adopters and technologies fixed and varied installation dates to isolate the effect of timing on cumulative emissions. [Compare the scenarios](https://heimdallr277.github.io/Environmental-Assessment-Framework/).
+
