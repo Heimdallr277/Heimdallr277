@@ -22,7 +22,7 @@ I ranked Eindhoven neighborhoods by lowest tree cover and by the area needed to 
 I reanalyzed a randomized insurance experiment and tested whether estimators recover known spillovers in simulated networks. [Explore the spillovers](https://heimdallr277.github.io/Causal-Retrofit/).
 
 **[HubCore](https://github.com/Heimdallr277/HubCore)** · Linear programming and cooperative game theory  
-My Streamlit app compares six cost-sharing rules and checks which groups of firms could save money by leaving a shared contract.
+My Streamlit app compares six cost-sharing rules and checks which groups of firms could save money by leaving a shared contract. [Try the app](https://hccore.streamlit.app/).
 
 **[Conversion timing](https://github.com/Heimdallr277/Environmental-Assessment-Framework)** · Simulation and life cycle assessment  
 I held adopters and technologies fixed and varied installation dates to isolate the effect of timing on cumulative emissions. [Compare the scenarios](https://heimdallr277.github.io/Environmental-Assessment-Framework/).
